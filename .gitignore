@@ -1,0 +1,10 @@
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Extension-specific
+*.crx
+*.pem
+
+# Git
+.git/
